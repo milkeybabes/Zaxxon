@@ -6,7 +6,9 @@ This Python translation follows the Rev D Z80 program through both fortresses, t
 
 ## Explore the arcade hardware
 
-Download [Zaxxon_Technical_Atlas.html](Zaxxon_Technical_Atlas.html) using **Download raw file** on GitHub, then open it in a recent browser. It works offline without Python or a ROM set. For GitHub Pages, serve the repository root and the index opens the atlas.
+**[Open the interactive Zaxxon technical atlas](https://milkeybabes.github.io/Zaxxon/Zaxxon_Technical_Atlas.html)**
+
+The atlas runs in your browser without Python or a ROM set. For offline use, open [Zaxxon_Technical_Atlas.html](Zaxxon_Technical_Atlas.html) on GitHub and select **Download raw file**.
 
 * Switch the slant off and inspect the tile under the pointer.
 * Follow a shot from tick 2,714 to the targeting cross at 2,732 and impact at 2,739.
