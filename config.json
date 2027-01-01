@@ -1,0 +1,49 @@
+{
+  "video": {
+    "fullscreen": false,
+    "smooth": false
+  },
+  "sound": {
+    "enabled": true,
+    "rate": 48000,
+    "volume": 100
+  },
+  "game": {
+    "lives": 3,
+    "extra_life": 10000,
+    "up_means_climb": false,
+    "invincible": false
+  },
+  "controls": {
+    "up": [
+      "up"
+    ],
+    "down": [
+      "down"
+    ],
+    "left": [
+      "left"
+    ],
+    "right": [
+      "right"
+    ],
+    "fire": [
+      "left ctrl",
+      "z"
+    ],
+    "start1": [
+      "1",
+      "return"
+    ],
+    "start2": [
+      "2"
+    ],
+    "coin": [
+      "5",
+      "c"
+    ],
+    "pause": [
+      "p"
+    ]
+  }
+}
